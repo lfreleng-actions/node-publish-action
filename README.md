@@ -742,7 +742,7 @@ any new entry point there.
 Two different Node.js floors apply, and they are not the same number:
 
 - **The development toolchain** needs the version in `engines`
-  (`^20.19.0 || ^22.13.0 || >=24`), the range ESLint, vitest and vite
+  (`^22.13.0 || >=24`), the range ESLint, vitest and vite
   all support. It governs
   `npm ci` and the commands above
 - **The bundles** target `node18`, because they run on whatever
