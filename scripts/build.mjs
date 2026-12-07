@@ -19,7 +19,7 @@ import { writeFileSync } from 'node:fs';
  * The Node.js the *bundle* must run on.
  *
  * Deliberately far below `package.json` engines, which describes the
- * development toolchain (vitest and vite need Node 20.19+). This is a
+ * development toolchain (Node.js 22.13+ or 24+). This is a
  * different floor: the bundle runs on whatever `node_version` selected for
  * the publish, so a conservative target widens the range that works, and
  * the publish step's --selftest catches anything older before npm runs.
